@@ -1,0 +1,6 @@
+{
+  "name": "Dzmakacunebi",
+  "description": "სამრეცხაო ბიზნესის მართვისა და ანალიტიკის მარტივი და ელეგანტური დაშბორდი სამი როლისთვის: ადმინი, მენეჯერი და პერსონალი.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
